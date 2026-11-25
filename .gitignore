@@ -1,0 +1,29 @@
+# Dependencies and builds (any folder)
+node_modules/
+dist/
+.angular/
+out-tsc/
+
+# Secrets
+.env
+*.env
+!.env.example
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# SSH keys for CI
+ci_key
+ci_key.pub
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+
+# Logs
+npm-debug.log*
+*.log
