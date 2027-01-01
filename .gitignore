@@ -27,3 +27,7 @@ ci_key.pub
 # Logs
 npm-debug.log*
 *.log
+
+# Personal practice notes
+CLEANUP.md
+.env
